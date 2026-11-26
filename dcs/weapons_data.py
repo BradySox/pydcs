@@ -2008,6 +2008,11 @@ class Weapons:
         "name": "B-8V20A - 20 x UnGd Rkts, 80 mm S-8KOM HEAT/Frag",
         "weight": 348,
     }
+    CATM_7F_3 = {
+        "clsid": "{F14-CATM7F3}",
+        "name": "CATM-7F-3",
+        "weight": 231,
+    }
     CATM_9M = {
         "clsid": "CATM-9M",
         "name": "Captive AIM-9M for ACM",
@@ -4094,84 +4099,84 @@ class Weapons:
     }
     LAU_105 = {
         "clsid": "LAU-105",
-        "name": "LAU-105",
-        "weight": 18,
+        "name": "DRA - 2 x LAU-105",
+        "weight": 74,
     }
     LAU_105_1_AIM_9L_L = {
         "clsid": "LAU-105_1*AIM-9L_L",
         "name": "LAU-105 - 1 x AIM-9L Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_AIM_9L_R = {
         "clsid": "LAU-105_1*AIM-9L_R",
         "name": "LAU-105 - 1 x AIM-9L Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_AIM_9M_L = {
         "clsid": "LAU-105_1*AIM-9M_L",
         "name": "LAU-105 - 1 x AIM-9M Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_AIM_9M_R = {
         "clsid": "LAU-105_1*AIM-9M_R",
         "name": "LAU-105 - 1 x AIM-9M Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_CATM_9M_L = {
         "clsid": "LAU-105_1*CATM-9M_L",
         "name": "LAU-105 - 1 x Captive AIM-9M for ACM",
-        "weight": 291.73,
+        "weight": 159.73,
     }
     LAU_105_1_CATM_9M_R = {
         "clsid": "LAU-105_1*CATM-9M_R",
         "name": "LAU-105 - 1 x Captive AIM-9M for ACM",
-        "weight": 291.73,
+        "weight": 159.73,
     }
     LAU_105_2_AIM_9L = {
         "clsid": "LAU-105_2*AIM-9L",
         "name": "LAU-105 - 2 x AIM-9L Sidewinder IR AAM",
-        "weight": 377.46,
+        "weight": 245.46,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_2_AIM_9P3 = {
         "clsid": "LAU-105_2*AIM-9P3",
         "name": "LAU-105 - 2 x AIM-9P3 Sidewinder IR AAM",
-        "weight": 367.4,
+        "weight": 235.4,
     }
     LAU_105_2_AIM_9P5 = {
         "clsid": "LAU-105_2*AIM-9P5",
         "name": "LAU-105 - 2 x AIM-9P5 Sidewinder IR AAM",
-        "weight": 367.4,
+        "weight": 235.4,
     }
     LAU_105_2_CATM_9M = {
         "clsid": "LAU-105_2*CATM-9M",
         "name": "LAU-105 - 2 x Captive AIM-9M for ACM",
-        "weight": 377.46,
+        "weight": 245.46,
     }
     LAU_105_AIS_ASQ_T50_L = {
         "clsid": "LAU-105_AIS_ASQ_T50_L",
         "name": "LAU-105 - 1 x AN/ASQ-T50 TCTS Pod - ACMI Pod",
-        "weight": 268.6,
+        "weight": 136.6,
     }
     LAU_105_AIS_ASQ_T50_R = {
         "clsid": "LAU-105_AIS_ASQ_T50_R",
         "name": "LAU-105 - 1 x AN/ASQ-T50 TCTS Pod - ACMI Pod",
-        "weight": 268.6,
+        "weight": 136.6,
     }
     LAU_105___2_x_AIM_9M_Sidewinder_IR_AAM = {
         "clsid": "{DB434044-F5D0-4F1F-9BA9-B73027E18DD3}",
         "name": "LAU-105 - 2 x AIM-9M Sidewinder IR AAM",
-        "weight": 377.46,
+        "weight": 245.46,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105___2_x_AIM_9P_Sidewinder_IR_AAM = {
         "clsid": "{3C0745ED-8B0B-42eb-B907-5BD5C1717447}",
         "name": "LAU-105 - 2 x AIM-9P Sidewinder IR AAM",
-        "weight": 355.68,
+        "weight": 223.68,
     }
     LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = {
         "clsid": "{F3EFE0AB-E91A-42D8-9CA2-B63C91ED570A}",
@@ -11726,6 +11731,7 @@ weapon_ids = {
     "B_8V20A_OFP2": Weapons.B_8V20A_OFP2,
     "B_8V20A_OM": Weapons.B_8V20A_OM,
     "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}": Weapons.B_8V20A___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag,
+    "{F14-CATM7F3}": Weapons.CATM_7F_3,
     "CATM-9M": Weapons.CATM_9M,
     "{C130-Cargo-Bay-M4}": Weapons.Cargo_Bay_M4,
     "CBLS-200": Weapons.CBLS_200,
