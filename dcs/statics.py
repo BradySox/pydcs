@@ -1890,6 +1890,14 @@ class Cargo:
         rate = 100
         can_cargo = True
 
+    class l118_unfolded(unittype.StaticType):
+        id = "l118_unfolded"
+        name = "L118 Firing Pos"
+        shape_name = "L118_Cargo_Unfolded"
+        category = "Cargos"
+        rate = 100
+        can_cargo = True
+
 cargo_map = {
     "barrels_cargo": Cargo.barrels_cargo,
     "fueltank_cargo": Cargo.fueltank_cargo,
@@ -1915,6 +1923,7 @@ cargo_map = {
     "M92_Ammo_Pallet": Cargo.M92_Ammo_Pallet,
     "M92_10Ft_Container": Cargo.M92_10Ft_Container,
     "l118": Cargo.l118,
+    "l118_unfolded": Cargo.l118_unfolded,
 }
 
 

@@ -581,6 +581,11 @@ class Weapons:
         "name": "AM39 EXOCET AShM",
         "weight": 670,
     }
+    AM39_Exocet = {
+        "clsid": "{AM39_Exocet}",
+        "name": "AM39 Exocet",
+        "weight": 670,
+    }
     AN_AAQ_13_LANTIRN_NAV_POD = {
         "clsid": "{F-15E_AAQ-13_LANTIRN}",
         "name": "AN/AAQ-13 LANTIRN NAV POD",
@@ -2499,17 +2504,17 @@ class Weapons:
     DIS_LD_10 = {
         "clsid": "DIS_LD-10",
         "name": "LD-10",
-        "weight": 289,
+        "weight": 259,
     }
     DIS_LD_10_DUAL_L = {
         "clsid": "DIS_LD-10_DUAL_L",
         "name": "LD-10 x 2",
-        "weight": 558,
+        "weight": 528,
     }
     DIS_LD_10_DUAL_R = {
         "clsid": "DIS_LD-10_DUAL_R",
         "name": "LD-10 x 2",
-        "weight": 558,
+        "weight": 528,
     }
     DIS_LS_6_100 = {
         "clsid": "DIS_LS_6_100",
@@ -6746,6 +6751,11 @@ class Weapons:
         "clsid": "{Rb04AI}",
         "name": "RB-04E (for A.I.) with launcher",
         "weight": 661,
+    }
+    RB_15F = {
+        "clsid": "{Rb_15}",
+        "name": "RB-15F",
+        "weight": 625,
     }
     RB_15F__for_A_I___with_launcher = {
         "clsid": "{Rb15AI}",
@@ -11494,6 +11504,7 @@ weapon_ids = {
     "ALQ_184": Weapons.ALQ_184,
     "ALQ_184_Long": Weapons.ALQ_184_Long,
     "{AM39}": Weapons.AM39_EXOCET_AShM,
+    "{AM39_Exocet}": Weapons.AM39_Exocet,
     "{F-15E_AAQ-13_LANTIRN}": Weapons.AN_AAQ_13_LANTIRN_NAV_POD,
     "{F-15E_AAQ-14_LANTIRN}": Weapons.AN_AAQ_14_LANTIRN_TGT_Pod,
     "{F-15E_AAQ-28_LITENING}": Weapons.AN_AAQ_28_LITENING_AT,
@@ -12668,6 +12679,7 @@ weapon_ids = {
     "{AB_RBK-500-PTAB-1M_BDZ-UMK2-B}": Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP_,
     "{Rb_04}": Weapons.RB_04E,
     "{Rb04AI}": Weapons.RB_04E__for_A_I___with_launcher,
+    "{Rb_15}": Weapons.RB_15F,
     "{Rb15AI}": Weapons.RB_15F__for_A_I___with_launcher,
     "{Rb_24J}": Weapons.RB_24J__AIM_9P3__Sidewinder_IR_AAM,
     "{Rb_24}": Weapons.RB_24__AIM_9B__Sidewinder_IR_AAM,

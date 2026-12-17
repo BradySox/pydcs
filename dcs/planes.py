@@ -851,7 +851,7 @@ class Su_25(PlaneType):
     width = 14.35
     length = 15.36
     fuel_max = 2835
-    max_speed = 980
+    max_speed = 975.6
     chaff = 128
     flare = 128
     charge_total = 256
@@ -862,283 +862,291 @@ class Su_25(PlaneType):
     livery_name = "SU-25"  # from type
 
     class Pylon1:
-        R_60M__AA_8_Aphid_B____IR_AAM = (1, Weapons.R_60M__AA_8_Aphid_B____IR_AAM)
         Smoke_Generator___red = (1, Weapons.Smoke_Generator___red)
         Smoke_Generator___green = (1, Weapons.Smoke_Generator___green)
         Smoke_Generator___blue = (1, Weapons.Smoke_Generator___blue)
         Smoke_Generator___white = (1, Weapons.Smoke_Generator___white)
         Smoke_Generator___yellow = (1, Weapons.Smoke_Generator___yellow)
         Smoke_Generator___orange = (1, Weapons.Smoke_Generator___orange)
+        R_60M__AA_8_Aphid_B____IR_AAM = (1, Weapons.R_60M__AA_8_Aphid_B____IR_AAM)
         R_60__AA_8_Aphid____IR_AAM = (1, Weapons.R_60__AA_8_Aphid____IR_AAM)
 
     class Pylon2:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (2, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (2, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (2, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (2, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (2, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (2, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (2, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (2, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (2, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (2, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (2, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (2, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (2, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (2, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (2, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (2, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (2, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (2, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (2, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (2, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (2, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (2, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (2, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (2, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (2, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (2, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (2, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (2, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (2, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (2, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (2, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (2, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (2, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (2, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (2, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (2, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (2, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (2, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (2, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (2, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (2, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (2, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (2, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (2, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (2, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
 
     class Pylon3:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (3, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (3, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (3, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (3, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (3, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (3, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (3, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (3, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (3, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (3, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (3, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (3, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (3, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (3, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (3, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (3, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (3, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (3, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (3, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (3, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (3, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (3, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (3, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (3, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (3, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (3, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (3, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (3, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (3, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (3, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (3, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (3, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (3, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (3, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (3, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (3, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (3, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (3, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (3, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (3, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (3, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (3, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (3, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (3, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (3, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (3, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
         Fuel_tank_800L_Wing = (3, Weapons.Fuel_tank_800L_Wing)
+        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (3, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
+        SPS_141___ECM_Jamming_Pod = (3, Weapons.SPS_141___ECM_Jamming_Pod)
 
     class Pylon4:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (4, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (4, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (4, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (4, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (4, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (4, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (4, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (4, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (4, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (4, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (4, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (4, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (4, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (4, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (4, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (4, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (4, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (4, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (4, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (4, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (4, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (4, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (4, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (4, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (4, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (4, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (4, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (4, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (4, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (4, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (4, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (4, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (4, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (4, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (4, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (4, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (4, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (4, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (4, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (4, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (4, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (4, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (4, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (4, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (4, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (4, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
         SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod = (4, Weapons.SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod)
+        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (4, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
 
     class Pylon5:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (5, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (5, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (5, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (5, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (5, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (5, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (5, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (5, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (5, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (5, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (5, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (5, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (5, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (5, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (5, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (5, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (5, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (5, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (5, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (5, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (5, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (5, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (5, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (5, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (5, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (5, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (5, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (5, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (5, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (5, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (5, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (5, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (5, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (5, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__ = (5, Weapons.Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (5, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (5, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (5, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (5, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (5, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (5, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (5, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (5, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (5, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (5, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (5, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
         Fuel_tank_800L_Wing = (5, Weapons.Fuel_tank_800L_Wing)
         SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod = (5, Weapons.SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod)
+        Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__ = (5, Weapons.Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__)
 
     class Pylon6:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (6, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (6, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (6, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (6, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (6, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (6, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (6, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (6, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (6, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (6, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (6, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (6, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (6, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (6, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (6, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (6, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (6, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (6, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (6, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (6, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (6, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (6, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (6, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (6, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (6, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (6, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (6, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (6, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (6, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (6, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (6, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (6, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (6, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (6, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__ = (6, Weapons.Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (6, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (6, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (6, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (6, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (6, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (6, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (6, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (6, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (6, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (6, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (6, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
         Fuel_tank_800L_Wing = (6, Weapons.Fuel_tank_800L_Wing)
         SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod = (6, Weapons.SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod)
+        Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__ = (6, Weapons.Kh_29L__AS_14_Kedge____657kg__ASM__Semi_Act_Laser__)
 
     class Pylon7:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (7, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (7, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (7, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (7, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (7, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (7, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (7, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (7, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (7, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (7, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (7, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (7, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (7, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (7, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (7, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (7, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (7, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (7, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (7, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (7, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (7, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (7, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (7, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (7, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (7, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (7, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (7, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (7, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (7, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (7, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (7, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (7, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (7, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (7, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (7, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (7, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (7, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (7, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (7, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (7, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (7, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (7, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (7, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (7, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (7, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (7, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
         SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod = (7, Weapons.SPPU_22_1___2_x_23mm__GSh_23L_Autocannon_Pod)
+        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (7, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
 
     class Pylon8:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (8, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (8, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (8, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (8, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (8, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (8, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (8, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (8, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (8, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (8, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (8, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (8, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (8, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (8, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (8, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (8, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (8, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (8, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (8, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (8, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (8, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (8, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (8, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (8, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (8, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (8, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (8, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (8, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (8, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (8, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (8, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (8, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (8, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (8, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (8, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (8, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (8, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (8, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (8, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (8, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (8, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (8, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (8, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (8, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (8, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (8, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
         Fuel_tank_800L_Wing = (8, Weapons.Fuel_tank_800L_Wing)
-        SPS_141___ECM_Jamming_Pod = (8, Weapons.SPS_141___ECM_Jamming_Pod)
+        Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__ = (8, Weapons.Kh_25ML__AS_10_Karen____300kg__ASM__Semi_Act_Laser__)
 
     class Pylon9:
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (9, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
         B_8M1___20_S_8OFP2 = (9, Weapons.B_8M1___20_S_8OFP2)
-        OFAB_100_120___100_kg_GP_Bomb_LD = (9, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = (9, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (9, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
+        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (9, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (9, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (9, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
+        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (9, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
+        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (9, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
+        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (9, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
+        S_25L___320Kg__340mm_Laser_Guided_Rkt = (9, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (9, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
+        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (9, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
         SAB_100MN___100_kg_Illumination_Bomb = (9, Weapons.SAB_100MN___100_kg_Illumination_Bomb)
         SAB_250_200___200_kg_Illumination_Bomb = (9, Weapons.SAB_250_200___200_kg_Illumination_Bomb)
         MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_ = (9, Weapons.MBD2_67U___4_x_OFAB_100_120___100_kg_GP_Bomb_LD_)
+        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (9, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
+        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (9, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
+        FAB_500M_62___500_kg_GP_Bomb_LD = (9, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
         OFAB_250_270___250_kg_GP_Bomb_LD = (9, Weapons.OFAB_250_270___250_kg_GP_Bomb_LD)
+        OFAB_100_120___100_kg_GP_Bomb_LD = (9, Weapons.OFAB_100_120___100_kg_GP_Bomb_LD)
         FAB_250M_62___250_kg_GP_Bomb_LD = (9, Weapons.FAB_250M_62___250_kg_GP_Bomb_LD)
         RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = (9, Weapons.RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP)
         RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = (9, Weapons.RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag)
-        FAB_500M_62___500_kg_GP_Bomb_LD = (9, Weapons.FAB_500M_62___500_kg_GP_Bomb_LD)
-        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (9, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = (9, Weapons.RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP)
         RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = (9, Weapons.RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag)
-        BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = (9, Weapons.BetAB_500___500_kg_Concrete_Piercing_Bomb_LD)
-        BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster = (9, Weapons.BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster)
-        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (9, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+        RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP = (9, Weapons.RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP)
         KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = (9, Weapons.KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag = (9, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KO_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag = (9, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5KP_HEAT_Frag)
-        UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE = (9, Weapons.UB_32A___32_x_UnGd_Rkts__57_mm_S_5M_HE)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag = (9, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag)
-        B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation = (9, Weapons.B_13L___5_x_UnGd_Rkts__122_mm_S_13OF_Blast_Fragmentation)
-        APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_ = (9, Weapons.APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk_)
-        O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator = (9, Weapons.O_25___1_x_UnGd_Rkts__340_mm_S_25_OFM_Hardened_Target_Penetrator)
-        O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation = (9, Weapons.O_25___1_x_UnGd_Rkts__420_mm_S_25_O_Fragmentation)
-        B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange = (9, Weapons.B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange)
-        S_25L___320Kg__340mm_Laser_Guided_Rkt = (9, Weapons.S_25L___320Kg__340mm_Laser_Guided_Rkt)
+        KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag = (9, Weapons.KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag)
+#ERRR <CLEAN>
 
     class Pylon10:
-        R_60M__AA_8_Aphid_B____IR_AAM = (10, Weapons.R_60M__AA_8_Aphid_B____IR_AAM)
         Smoke_Generator___red = (10, Weapons.Smoke_Generator___red)
         Smoke_Generator___green = (10, Weapons.Smoke_Generator___green)
         Smoke_Generator___blue = (10, Weapons.Smoke_Generator___blue)
         Smoke_Generator___white = (10, Weapons.Smoke_Generator___white)
         Smoke_Generator___yellow = (10, Weapons.Smoke_Generator___yellow)
         Smoke_Generator___orange = (10, Weapons.Smoke_Generator___orange)
+        R_60M__AA_8_Aphid_B____IR_AAM = (10, Weapons.R_60M__AA_8_Aphid_B____IR_AAM)
         R_60__AA_8_Aphid____IR_AAM = (10, Weapons.R_60__AA_8_Aphid____IR_AAM)
 
     pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
-    tasks = [task.GroundAttack, task.RunwayAttack, task.PinpointStrike, task.CAS, task.AFAC, task.AntishipStrike]
+    tasks = [task.AFAC, task.SEAD, task.AntishipStrike, task.CAS, task.PinpointStrike, task.GroundAttack, task.RunwayAttack]
     task_default = task.CAS
 
 
@@ -7897,6 +7905,8 @@ class A_10C_2(PlaneType):
 
     property_defaults: Dict[str, Any] = {
         "HelmetMountedDevice": 1,
+        "PilotGender": 0,
+        "AirRefuelingProbeAdapter": False,
         "VoiceCallsignLabel": None,
         "VoiceCallsignNumber": None,
         "SADL_TN": None,
@@ -7911,6 +7921,16 @@ class A_10C_2(PlaneType):
                 Not_installed = 0
                 HMCS = 1
                 HMCS___NVG = 2
+
+        class PilotGender:
+            id = "PilotGender"
+
+            class Values:
+                Male = 0
+                Female = 1
+
+        class AirRefuelingProbeAdapter:
+            id = "AirRefuelingProbeAdapter"
 
         class VoiceCallsignLabel:
             id = "VoiceCallsignLabel"
@@ -7934,6 +7954,24 @@ class A_10C_2(PlaneType):
                 1: "HMCS",
                 2: "HMCS + NVG",
             },
+        ),
+        "PilotGender": UnitPropertyDescription(
+            identifier="PilotGender",
+            control="comboList",
+            label="Pilot Gender",
+            default=0,
+            w_ctrl=150,
+            values={
+                0: "Male",
+                1: "Female",
+            },
+        ),
+        "AirRefuelingProbeAdapter": UnitPropertyDescription(
+            identifier="AirRefuelingProbeAdapter",
+            control="checkbox",
+            label="Probe Refueling Adapter (PRA)",
+            default=False,
+            weight_when_on=45,
         ),
         "datalink_Label": UnitPropertyDescription(
             identifier="datalink_Label",
@@ -10089,7 +10127,7 @@ class AV8BNA(PlaneType):
         "GBULaserCode100": UnitPropertyDescription(
             identifier="GBULaserCode100",
             control="spinbox",
-            label="Laser code 2nd dgt GBU, 1x11",
+            label="Laser code for GBUs, 1x11",
             minimum=5,
             maximum=8,
             default=6,
@@ -10098,7 +10136,7 @@ class AV8BNA(PlaneType):
         "GBULaserCode10": UnitPropertyDescription(
             identifier="GBULaserCode10",
             control="spinbox",
-            label="Laser code 3rd dgt GBU, 11x1",
+            label="Laser code for GBUs, 11x1",
             minimum=1,
             maximum=8,
             default=8,
@@ -10107,7 +10145,7 @@ class AV8BNA(PlaneType):
         "GBULaserCode1": UnitPropertyDescription(
             identifier="GBULaserCode1",
             control="spinbox",
-            label="Laser code 4th dgt GBU, 111x",
+            label="Laser code for GBUs, 111x",
             minimum=1,
             maximum=8,
             default=8,
@@ -12704,11 +12742,11 @@ class F_104G(PlaneType):
         SAMP_250___250_kg_GP_Bomb_LD = (2, Weapons.SAMP_250___250_kg_GP_Bomb_LD)
         SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD = (2, Weapons.SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD)
         Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (2, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        BL_755_CBU___450kg__147_Frag_Pen_bomblets = (2, Weapons.BL_755_CBU___450kg__147_Frag_Pen_bomblets)
         LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (2, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
         LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (2, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
         LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (2, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
         LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (2, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (2, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
         LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_ = (2, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_)
         PYLON_TANK_F104 = (2, Weapons.PYLON_TANK_F104)
         PYLON_TANK_F104_EMPTY = (2, Weapons.PYLON_TANK_F104_EMPTY)
@@ -12728,6 +12766,7 @@ class F_104G(PlaneType):
         SAMP_250___250_kg_GP_Bomb_LD = (4, Weapons.SAMP_250___250_kg_GP_Bomb_LD)
         SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD = (4, Weapons.SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD)
         Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (4, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        BL_755_CBU___450kg__147_Frag_Pen_bomblets = (4, Weapons.BL_755_CBU___450kg__147_Frag_Pen_bomblets)
 #ERRR <CLEAN>
 
     class Pylon5:
@@ -12744,11 +12783,11 @@ class F_104G(PlaneType):
         SAMP_250___250_kg_GP_Bomb_LD = (6, Weapons.SAMP_250___250_kg_GP_Bomb_LD)
         SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD = (6, Weapons.SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD)
         Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (6, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        BL_755_CBU___450kg__147_Frag_Pen_bomblets = (6, Weapons.BL_755_CBU___450kg__147_Frag_Pen_bomblets)
         LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (6, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
         LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (6, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
         LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (6, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
         LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (6, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
-        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (6, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
         LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_ = (6, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_)
         PYLON_TANK_F104 = (6, Weapons.PYLON_TANK_F104)
         PYLON_TANK_F104_EMPTY = (6, Weapons.PYLON_TANK_F104_EMPTY)
@@ -13415,6 +13454,7 @@ class F_16C_50(PlaneType):
 
     property_defaults: Dict[str, Any] = {
         "LAU3ROF": 0,
+        "AllowJHMCS": True,
         "HelmetMountedDevice": 1,
         "VoiceCallsignLabel": None,
         "VoiceCallsignNumber": None,
@@ -13429,6 +13469,9 @@ class F_16C_50(PlaneType):
             class Values:
                 Single = 0
                 Ripple = 1
+
+        class AllowJHMCS:
+            id = "AllowJHMCS"
 
         class HelmetMountedDevice:
             id = "HelmetMountedDevice"
@@ -13459,6 +13502,13 @@ class F_16C_50(PlaneType):
                 0: "Single",
                 1: "Ripple",
             },
+        ),
+        "AllowJHMCS": UnitPropertyDescription(
+            identifier="AllowJHMCS",
+            control="checkbox",
+            label="Allow JHMCS",
+            player_only=True,
+            default=True,
         ),
         "HelmetMountedDevice": UnitPropertyDescription(
             identifier="HelmetMountedDevice",
@@ -19677,6 +19727,7 @@ class FA_18C_hornet(PlaneType):
     property_defaults: Dict[str, Any] = {
         "OuterBoard": 0,
         "InnerBoard": 0,
+        "AllowJHMCS": True,
         "HelmetMountedDevice": 1,
         "VoiceCallsignLabel": None,
         "VoiceCallsignNumber": None,
@@ -19698,6 +19749,9 @@ class FA_18C_hornet(PlaneType):
             class Values:
                 Single = 0
                 Ripple = 1
+
+        class AllowJHMCS:
+            id = "AllowJHMCS"
 
         class HelmetMountedDevice:
             id = "HelmetMountedDevice"
@@ -19740,6 +19794,13 @@ class FA_18C_hornet(PlaneType):
                 0: "Single",
                 1: "Ripple",
             },
+        ),
+        "AllowJHMCS": UnitPropertyDescription(
+            identifier="AllowJHMCS",
+            control="checkbox",
+            label="Allow JHMCS",
+            player_only=True,
+            default=True,
         ),
         "HelmetMountedDevice": UnitPropertyDescription(
             identifier="HelmetMountedDevice",
